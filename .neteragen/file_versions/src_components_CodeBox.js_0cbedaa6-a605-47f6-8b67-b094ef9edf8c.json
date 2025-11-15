@@ -1,0 +1,16 @@
+{
+  "file_name": "src/components/CodeBox.js",
+  "revision_id": "0cbedaa6-a605-47f6-8b67-b094ef9edf8c",
+  "metadata": {
+    "timestamp": "2025-11-15T10:40:05.289527",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 2492,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create CodeBox.js component"
+  },
+  "content": "// Component to display the code that needs to be typed\nexport class CodeBox {\n    constructor(container) {\n        this.container = container;\n        this.codeText = '';\n        this.comparison = [];\n    }\n\n    /**\n     * Render the code box\n     * @param {string} code - Code to display\n     * @param {string} language - Programming language\n     */\n    render(code, language = 'javascript') {\n        this.codeText = code;\n        \n        this.container.innerHTML = `\n            <div class=\"code-box\">\n                <h3>Type this code (${language}):</h3>\n                <div class=\"code-display\" id=\"codeDisplay\"></div>\n            </div>\n        `;\n        \n        this.updateDisplay();\n    }\n\n    /**\n     * Update display with comparison results\n     * @param {Array} comparison - Array of character comparison objects\n     */\n    updateComparison(comparison) {\n        this.comparison = comparison;\n        this.updateDisplay();\n    }\n\n    /**\n     * Update the visual display of code with highlighting\n     */\n    updateDisplay() {\n        const codeDisplay = document.getElementById('codeDisplay');\n        if (!codeDisplay) return;\n        \n        if (this.comparison.length === 0) {\n            // No comparison yet, show plain code\n            codeDisplay.innerHTML = this.escapeHtml(this.codeText)\n                .split('')\n                .map((char, i) => `<span class=\"char\" data-index=\"${i}\">${char === '\\n' ? '<br>' : char}</span>`)\n                .join('');\n        } else {\n            // Show code with comparison highlighting\n            codeDisplay.innerHTML = this.comparison.map((item, i) => {\n                const char = item.char === '\\n' ? '<br>' : this.escapeHtml(item.char);\n                const statusClass = item.status;\n                const currentClass = i === this.comparison.findIndex(c => c.status === 'pending') ? 'current' : '';\n                \n                return `<span class=\"char ${statusClass} ${currentClass}\" data-index=\"${i}\">${char}</span>`;\n            }).join('');\n        }\n    }\n\n    /**\n     * Escape HTML special characters\n     * @param {string} text - Text to escape\n     * @returns {string} - Escaped text\n     */\n    escapeHtml(text) {\n        const div = document.createElement('div');\n        div.textContent = text;\n        return div.innerHTML;\n    }\n\n    /**\n     * Clear the code box\n     */\n    clear() {\n        this.codeText = '';\n        this.comparison = [];\n        this.container.innerHTML = '';\n    }\n}\n",
+  "saved_at": "2025-11-15T10:40:05.289527"
+}

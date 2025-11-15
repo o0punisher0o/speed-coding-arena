@@ -1,0 +1,16 @@
+{
+  "file_name": "src/main.js",
+  "revision_id": "df1a5b9c-7a1a-49e4-a682-e03bbdfcaa9a",
+  "metadata": {
+    "timestamp": "2025-11-15T10:41:29.545884",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 2631,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create main.js"
+  },
+  "content": "import { CodeGenerator } from './logic/codeGenerator.js';\nimport { SpeedSimulation } from './logic/speedSimulation.js';\nimport { Scoring } from './logic/scoring.js';\nimport { HomeScreen } from './screens/HomeScreen.js';\nimport { GameScreen } from './screens/GameScreen.js';\nimport { ResultScreen } from './screens/ResultScreen.js';\n\n// Main application controller\nclass SpeedCodingArena {\n    constructor() {\n        this.appContainer = document.getElementById('app');\n        \n        // Initialize logic modules\n        this.codeGenerator = new CodeGenerator();\n        this.speedSimulation = new SpeedSimulation();\n        this.scoring = new Scoring();\n        \n        // Initialize screens\n        this.homeScreen = new HomeScreen(this.appContainer, () => this.startGame());\n        this.gameScreen = null;\n        this.resultScreen = new ResultScreen(this.appContainer, () => this.restartGame());\n        \n        this.currentScreen = null;\n    }\n\n    /**\n     * Initialize and show home screen\n     */\n    init() {\n        this.showHomeScreen();\n    }\n\n    /**\n     * Show home screen\n     */\n    showHomeScreen() {\n        this.clearCurrentScreen();\n        this.homeScreen.render();\n        this.currentScreen = 'home';\n    }\n\n    /**\n     * Start the game\n     */\n    startGame() {\n        this.clearCurrentScreen();\n        \n        // Create new game screen instance\n        this.gameScreen = new GameScreen(\n            this.appContainer,\n            this.codeGenerator,\n            this.speedSimulation,\n            this.scoring,\n            (winner, stats) => this.showResults(winner, stats)\n        );\n        \n        this.gameScreen.render();\n        this.currentScreen = 'game';\n    }\n\n    /**\n     * Show results screen\n     * @param {string} winner - 'player' or 'ai'\n     * @param {Object} stats - Game statistics\n     */\n    showResults(winner, stats) {\n        this.clearCurrentScreen();\n        this.resultScreen.render(winner, stats);\n        this.currentScreen = 'result';\n    }\n\n    /**\n     * Restart the game\n     */\n    restartGame() {\n        this.startGame();\n    }\n\n    /**\n     * Clear current screen\n     */\n    clearCurrentScreen() {\n        if (this.currentScreen === 'home') {\n            this.homeScreen.clear();\n        } else if (this.currentScreen === 'game' && this.gameScreen) {\n            this.gameScreen.clear();\n        } else if (this.currentScreen === 'result') {\n            this.resultScreen.clear();\n        }\n    }\n}\n\n// Initialize application when DOM is ready\ndocument.addEventListener('DOMContentLoaded', () => {\n    const app = new SpeedCodingArena();\n    app.init();\n});\n",
+  "saved_at": "2025-11-15T10:41:29.546394"
+}

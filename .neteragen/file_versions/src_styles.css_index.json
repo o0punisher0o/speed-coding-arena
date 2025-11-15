@@ -1,0 +1,47 @@
+{
+  "file_name": "src/styles.css",
+  "revisions": [
+    {
+      "revision_id": "2456a738-9ed4-4761-b852-3433be684675",
+      "metadata": {
+        "timestamp": "2025-11-15T11:19:49.295530",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 9414,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Add difficulty selector and game info styles"
+      },
+      "saved_at": "2025-11-15T11:19:49.298489"
+    },
+    {
+      "revision_id": "1f0b93aa-4a16-4874-ac27-4a763269432b",
+      "metadata": {
+        "timestamp": "2025-11-15T10:42:07.643125",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 7379,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create styles.css with neon dark theme"
+      },
+      "saved_at": "2025-11-15T10:42:07.667829"
+    },
+    {
+      "revision_id": "fd876aa0-486a-4fdf-b898-f661871a6c0c",
+      "metadata": {
+        "timestamp": "2025-11-15T10:42:07.636645",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:42:07.636645"
+    }
+  ]
+}

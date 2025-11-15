@@ -1,0 +1,47 @@
+{
+  "file_name": "src/logic/speedSimulation.js",
+  "revisions": [
+    {
+      "revision_id": "5774f47f-29b2-43b8-9471-f7815495e8c9",
+      "metadata": {
+        "timestamp": "2025-11-15T11:19:22.461611",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 3522,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Update AI difficulty levels to easy/normal/hard"
+      },
+      "saved_at": "2025-11-15T11:19:22.463165"
+    },
+    {
+      "revision_id": "81c25736-8061-4a27-a505-785840a80e7c",
+      "metadata": {
+        "timestamp": "2025-11-15T10:39:35.711296",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 3499,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create speedSimulation.js"
+      },
+      "saved_at": "2025-11-15T10:39:35.737232"
+    },
+    {
+      "revision_id": "186a0f51-0415-4572-92c3-e4d9a448a697",
+      "metadata": {
+        "timestamp": "2025-11-15T10:39:35.707482",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:39:35.708638"
+    }
+  ]
+}

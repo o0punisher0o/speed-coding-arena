@@ -1,0 +1,47 @@
+{
+  "file_name": "src/main.js",
+  "revisions": [
+    {
+      "revision_id": "96fc1d2a-467d-4e6c-975c-4c49e88e20d3",
+      "metadata": {
+        "timestamp": "2025-11-15T11:17:56.252944",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 2894,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Update main.js with difficulty system"
+      },
+      "saved_at": "2025-11-15T11:17:56.256518"
+    },
+    {
+      "revision_id": "df1a5b9c-7a1a-49e4-a682-e03bbdfcaa9a",
+      "metadata": {
+        "timestamp": "2025-11-15T10:41:29.545884",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 2631,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create main.js"
+      },
+      "saved_at": "2025-11-15T10:41:29.566528"
+    },
+    {
+      "revision_id": "898b073c-1350-438b-969a-7c99efc39f3b",
+      "metadata": {
+        "timestamp": "2025-11-15T10:41:29.539656",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:41:29.544862"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "file_name": "index.html",
+  "revision_id": "437192d9-a5df-49f2-9750-9aaec5b47e38",
+  "metadata": {
+    "timestamp": "2025-11-15T10:38:34.495793",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 1097,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create index.html"
+  },
+  "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Speed Coding Arena - Quadcode.ai</title>\n    <link rel=\"stylesheet\" href=\"src/styles.css\">\n</head>\n<body>\n    <div id=\"app\"></div>\n    \n    <!-- Load modules in correct order -->\n    <script type=\"module\" src=\"src/logic/codeGenerator.js\"></script>\n    <script type=\"module\" src=\"src/logic/speedSimulation.js\"></script>\n    <script type=\"module\" src=\"src/logic/scoring.js\"></script>\n    <script type=\"module\" src=\"src/components/CodeBox.js\"></script>\n    <script type=\"module\" src=\"src/components/InputArea.js\"></script>\n    <script type=\"module\" src=\"src/components/OpponentProgress.js\"></script>\n    <script type=\"module\" src=\"src/components/Scoreboard.js\"></script>\n    <script type=\"module\" src=\"src/screens/HomeScreen.js\"></script>\n    <script type=\"module\" src=\"src/screens/GameScreen.js\"></script>\n    <script type=\"module\" src=\"src/screens/ResultScreen.js\"></script>\n    <script type=\"module\" src=\"src/main.js\"></script>\n</body>\n</html>\n",
+  "saved_at": "2025-11-15T10:38:34.495793"
+}

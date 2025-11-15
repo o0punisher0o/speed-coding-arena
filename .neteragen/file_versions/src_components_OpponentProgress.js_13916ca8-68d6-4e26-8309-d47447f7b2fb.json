@@ -1,0 +1,16 @@
+{
+  "file_name": "src/components/OpponentProgress.js",
+  "revision_id": "13916ca8-68d6-4e26-8309-d47447f7b2fb",
+  "metadata": {
+    "timestamp": "2025-11-15T10:40:24.782092",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 1452,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create OpponentProgress.js component"
+  },
+  "content": "// Component to show AI opponent progress\nexport class OpponentProgress {\n    constructor(container) {\n        this.container = container;\n        this.progress = 0;\n    }\n\n    /**\n     * Render the opponent progress bar\n     */\n    render() {\n        this.container.innerHTML = `\n            <div class=\"opponent-progress\">\n                <h3>🤖 AI Opponent Progress</h3>\n                <div class=\"progress-bar\">\n                    <div class=\"progress-fill\" id=\"opponentProgressFill\" style=\"width: 0%\"></div>\n                    <div class=\"progress-text\" id=\"opponentProgressText\">0%</div>\n                </div>\n            </div>\n        `;\n    }\n\n    /**\n     * Update progress bar\n     * @param {number} percentage - Progress percentage (0-100)\n     */\n    updateProgress(percentage) {\n        this.progress = Math.min(100, Math.max(0, percentage));\n        \n        const fillElement = document.getElementById('opponentProgressFill');\n        const textElement = document.getElementById('opponentProgressText');\n        \n        if (fillElement) {\n            fillElement.style.width = `${this.progress}%`;\n        }\n        \n        if (textElement) {\n            textElement.textContent = `${Math.round(this.progress)}%`;\n        }\n    }\n\n    /**\n     * Reset progress to 0\n     */\n    reset() {\n        this.updateProgress(0);\n    }\n\n    /**\n     * Clear the component\n     */\n    clear() {\n        this.container.innerHTML = '';\n    }\n}\n",
+  "saved_at": "2025-11-15T10:40:24.782092"
+}

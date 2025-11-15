@@ -1,0 +1,16 @@
+{
+  "file_name": "src/components/Scoreboard.js",
+  "revision_id": "b9cecee3-9272-4d02-820b-d7afa2e6d0fe",
+  "metadata": {
+    "timestamp": "2025-11-15T10:40:35.319638",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 2308,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create Scoreboard.js component"
+  },
+  "content": "// Component to display game statistics\nexport class Scoreboard {\n    constructor(container) {\n        this.container = container;\n        this.stats = {\n            wpm: 0,\n            accuracy: 0,\n            time: 0,\n            errors: 0\n        };\n    }\n\n    /**\n     * Render the scoreboard\n     */\n    render() {\n        this.container.innerHTML = `\n            <div class=\"scoreboard\">\n                <div class=\"stat-card\">\n                    <h4>Speed</h4>\n                    <div class=\"value\" id=\"statWPM\">0 WPM</div>\n                </div>\n                <div class=\"stat-card\">\n                    <h4>Accuracy</h4>\n                    <div class=\"value\" id=\"statAccuracy\">100%</div>\n                </div>\n                <div class=\"stat-card\">\n                    <h4>Time</h4>\n                    <div class=\"value\" id=\"statTime\">0s</div>\n                </div>\n                <div class=\"stat-card\">\n                    <h4>Errors</h4>\n                    <div class=\"value\" id=\"statErrors\">0</div>\n                </div>\n            </div>\n        `;\n    }\n\n    /**\n     * Update statistics display\n     * @param {Object} stats - Statistics object\n     */\n    updateStats(stats) {\n        this.stats = { ...this.stats, ...stats };\n        \n        const wpmElement = document.getElementById('statWPM');\n        const accuracyElement = document.getElementById('statAccuracy');\n        const timeElement = document.getElementById('statTime');\n        const errorsElement = document.getElementById('statErrors');\n        \n        if (wpmElement) {\n            wpmElement.textContent = `${this.stats.wpm || 0} WPM`;\n        }\n        \n        if (accuracyElement) {\n            accuracyElement.textContent = `${this.stats.accuracy || 100}%`;\n        }\n        \n        if (timeElement) {\n            timeElement.textContent = `${this.stats.time || 0}s`;\n        }\n        \n        if (errorsElement) {\n            errorsElement.textContent = `${this.stats.errors || 0}`;\n        }\n    }\n\n    /**\n     * Reset all stats to 0\n     */\n    reset() {\n        this.updateStats({\n            wpm: 0,\n            accuracy: 100,\n            time: 0,\n            errors: 0\n        });\n    }\n\n    /**\n     * Clear the scoreboard\n     */\n    clear() {\n        this.container.innerHTML = '';\n    }\n}\n",
+  "saved_at": "2025-11-15T10:40:35.319638"
+}

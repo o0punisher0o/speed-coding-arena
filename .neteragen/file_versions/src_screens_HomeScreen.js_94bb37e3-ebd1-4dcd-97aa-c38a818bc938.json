@@ -1,0 +1,16 @@
+{
+  "file_name": "src/screens/HomeScreen.js",
+  "revision_id": "94bb37e3-ebd1-4dcd-97aa-c38a818bc938",
+  "metadata": {
+    "timestamp": "2025-11-15T10:40:45.569667",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 1438,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": "Create HomeScreen.js"
+  },
+  "content": "// Home screen with start button\nexport class HomeScreen {\n    constructor(container, onStart) {\n        this.container = container;\n        this.onStart = onStart;\n    }\n\n    /**\n     * Render the home screen\n     */\n    render() {\n        this.container.innerHTML = `\n            <div class=\"home-screen\">\n                <h1 class=\"neon-glow\">⚡ SPEED CODING ARENA ⚡</h1>\n                <p>\n                    Test your coding speed against an AI opponent!<br>\n                    Type the code as fast and accurately as possible.<br>\n                    Beat the AI to win!\n                </p>\n                <button class=\"btn\" id=\"startButton\">START GAME</button>\n                <div style=\"margin-top: 40px; color: var(--text-secondary);\">\n                    <p>🎯 Type accurately for higher scores</p>\n                    <p>⚡ Speed matters - but so does precision</p>\n                    <p>🤖 AI difficulty adapts to challenge you</p>\n                </div>\n            </div>\n        `;\n        \n        // Add event listener to start button\n        const startButton = document.getElementById('startButton');\n        if (startButton) {\n            startButton.addEventListener('click', () => {\n                if (this.onStart) {\n                    this.onStart();\n                }\n            });\n        }\n    }\n\n    /**\n     * Clear the home screen\n     */\n    clear() {\n        this.container.innerHTML = '';\n    }\n}\n",
+  "saved_at": "2025-11-15T10:40:45.569667"
+}

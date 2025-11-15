@@ -1,0 +1,33 @@
+{
+  "file_name": "src/components/CodeBox.js",
+  "revisions": [
+    {
+      "revision_id": "0cbedaa6-a605-47f6-8b67-b094ef9edf8c",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:05.289527",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 2492,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create CodeBox.js component"
+      },
+      "saved_at": "2025-11-15T10:40:05.323021"
+    },
+    {
+      "revision_id": "a0305de9-8840-4635-b20b-03591826d33c",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:05.289013",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:40:05.289527"
+    }
+  ]
+}

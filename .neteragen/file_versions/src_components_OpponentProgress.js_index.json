@@ -1,0 +1,33 @@
+{
+  "file_name": "src/components/OpponentProgress.js",
+  "revisions": [
+    {
+      "revision_id": "13916ca8-68d6-4e26-8309-d47447f7b2fb",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:24.782092",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 1452,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create OpponentProgress.js component"
+      },
+      "saved_at": "2025-11-15T10:40:24.805563"
+    },
+    {
+      "revision_id": "479ed283-87f3-4a8b-bcb0-7ef5ec79b1cf",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:24.778963",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:40:24.779486"
+    }
+  ]
+}

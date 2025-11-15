@@ -1,0 +1,33 @@
+{
+  "file_name": "src/components/InputArea.js",
+  "revisions": [
+    {
+      "revision_id": "0b8b3f63-ea1f-4622-a254-e33a8554cc69",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:16.298854",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 2806,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "Create InputArea.js component"
+      },
+      "saved_at": "2025-11-15T10:40:16.320726"
+    },
+    {
+      "revision_id": "feca0556-1e45-48b8-9ff6-1f2b1c72ac21",
+      "metadata": {
+        "timestamp": "2025-11-15T10:40:16.295175",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 0,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2025-11-15T10:40:16.296228"
+    }
+  ]
+}
